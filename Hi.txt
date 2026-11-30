@@ -1,0 +1,4 @@
+Hi
+
+This file was added on 17 August 2023 as the first practice file in the workshop.
+The original commit left it empty. Creating a file and committing it was the whole exercise.

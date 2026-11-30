@@ -1,11 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dev Branch Code</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev Branch Code · Intro to Git &amp; GitHub</title>
+<meta name="description" content="The dev branch page from the Intro to Git and GitHub workshop.">
+<meta name="author" content="Muhammad Asim">
+<meta name="theme-color" content="#F5F9FC">
+<link rel="canonical" href="https://devistic-asim.github.io/intro-about-github.io/dev.html">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<script>
+(function () {
+  var key = "devistic-theme";
+  var choice = "system";
+  try {
+    var stored = localStorage.getItem(key);
+    if (stored === "light" || stored === "dark" || stored === "system") choice = stored;
+  } catch (e) {}
+  var dark = choice === "dark" || (choice === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  var root = document.documentElement;
+  root.setAttribute("data-theme", dark ? "dark" : "light");
+  root.setAttribute("data-theme-choice", choice);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", dark ? "#1E293B" : "#F5F9FC");
+})();
+</script>
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <h1>Dev Branch Code</h1>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-top">
+    <div class="brand">
+      <a class="logo-link" href="https://github.com/devistic-asim" target="_blank" rel="noopener noreferrer">
+        <img src="assets/devistic-logo.jpg" width="48" height="48" alt="Devistic, Muhammad Asim on GitHub (opens in a new tab)">
+      </a>
+      <a class="product" href="index.html">Intro to Git &amp; GitHub</a>
+    </div>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <div class="theme" role="group" aria-label="Color theme">
+      <button type="button" data-theme-choice-btn="light" aria-pressed="false">Light</button>
+      <button type="button" data-theme-choice-btn="dark" aria-pressed="false">Dark</button>
+      <button type="button" data-theme-choice-btn="system" aria-pressed="false">System</button>
+    </div>
+    <script>
+    (function () {
+      var choice = document.documentElement.getAttribute("data-theme-choice") || "system";
+      var buttons = document.querySelectorAll("[data-theme-choice-btn]");
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-theme-choice-btn") === choice ? "true" : "false");
+      }
+    })();
+    </script>
+  </div>
+  <div class="wrap header-nav">
+    <nav id="site-nav" class="site-nav" data-open="false" aria-label="Guide sections">
+      <a href="index.html#what">What</a>
+<a href="index.html#setup">Setup</a>
+<a href="index.html#commands">Commands</a>
+<a href="index.html#branching">Branches</a>
+<a href="index.html#collaborate">Together</a>
+<a href="index.html#mistakes">Fixes</a>
+<a href="index.html#cheatsheet">Sheet</a>
+    </nav>
+  </div>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+<main id="main" class="wrap page" tabindex="-1">
+  <p class="crumb"><a href="index.html">Guide</a> <span aria-hidden="true">/</span> Dev Branch Code</p>
+  <h1>Dev Branch Code</h1>
+  <hr>
+<p>This file was added on the dev branch on 19 August 2023. The original page was the heading above and nothing else.</p>
+<h2>Where this branch sits</h2>
+<p>In the workshop model, dev (also called test) is the integration branch under <code>main</code>. Design and backend were created from it. Work landed here before it was ready for main. See the <a href="index.html#branching">branch diagram</a>.</p>
+
+  <h2>Other workshop pages</h2>
+<ul class="related">
+<li><a href="hello-world.html">Hello World</a></li>
+<li><a href="person-1.html">Person 1 Portfolio</a></li>
+<li><a href="person-2.html">Person 2 Portfolio</a></li>
+<li><a href="person-3.html">My Intro</a></li>
+<li><a href="design.html">Design Branch Code</a></li>
+<li><a href="backend.html">Backend Branch Code</a></li>
+<li><a href="Hi.txt">Hi.txt</a></li>
+<li><a href="index.html#workshop">All workshop pages</a></li>
+</ul>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-lead">Built by Muhammad Asim — open to part-time roles and custom solutions</p>
+    <div class="footer-grid">
+      <div>
+        <h2>Portfolio</h2>
+        <p><a href="https://devistic-asim.github.io/" target="_blank" rel="noopener noreferrer">devistic-asim.github.io<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+      <div>
+        <h2>Free tools</h2>
+        <ul>
+          <li><a href="https://devistic-asim.github.io/devistic-cv/" target="_blank" rel="noopener noreferrer">Devistic CV<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://devistic-asim.github.io/devistic-qr/" target="_blank" rel="noopener noreferrer">Devistic QR<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://devistic-asim.github.io/devistic-text-compare/" target="_blank" rel="noopener noreferrer">Devistic Text Compare<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://devistic-asim.github.io/devistic-json-beautify/" target="_blank" rel="noopener noreferrer">Devistic JSON Beautify<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+<li><a href="https://devistic-asim.github.io/devistic-ocr-image-to-text/" target="_blank" rel="noopener noreferrer">Devistic OCR<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="https://github.com/devistic-asim" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://linkedin.com/in/devistic-asim" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-meta"><a href="https://github.com/devistic-asim/intro-about-github.io" target="_blank" rel="noopener noreferrer">Source<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/devistic-asim/intro-about-github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</footer>
+<p id="copy-status" class="visually-hidden" role="status" aria-live="polite"></p>
+<script src="js/site.js"></script>
 </body>
 </html>

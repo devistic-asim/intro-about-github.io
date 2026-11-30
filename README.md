@@ -1,70 +1,23 @@
-## Welcome to intro-about-github!
+# Intro to Git & GitHub
 
-This repository is designed for practice and learning purposes.
+A beginner-friendly guide to Git and GitHub by Muhammad Asim, Senior .NET Engineer.
 
-## Lecture Notes:              
+**Live site:** https://devistic-asim.github.io/intro-about-github.io/
 
-* Introduction to Version Control and GitHub.     
-* Understanding version control and its importance.   
-* Github Authentication or First-Time Usage Commands
-* Introduction to Git and GitHub.                 
-* Creating a GitHub account.                      
-* Initializing a repository.                      
-* Basic Git commands (clone, status, add, commit, push, pull).                                        
-* Collaborative workflows (fork, branch, pull request).
+## What it is
 
-## Git/Github Authentication:
-For first-time usage, we need to configure authentication for our Git account. To do this, we use the following commands:
+One page that explains what Git and GitHub are, how to install and set them up, the commands you will actually run, branches and pull requests, forking, and the mistakes that stop a first push. The August 2023 workshop files (`dev.html`, `design.html`, `backend.html`, `person-1.html`, `person-2.html`, `person-3.html`, `hello-world.html`, and `Hi.txt`) are still part of the site.
 
-```
-git config --global user.name "Your Name"
-git config --global user.email "your.email@example.com"
-```
-Note:
+## Use it
 
-* "Your Name" represents the name you want to display on commits in your repositories.        
-* "your.email@example.com" is the email associated with your GitHub account.
+Read the live site. To read it locally, clone the repository and open `index.html`. There is no build step.
 
-## Workflow:
+Practice on a branch, not on `main`. The guide’s own commands are safe to copy.
 
-* Introduction to Git and GitHub:     
-    Initializing a repository   
+## Contribute
 
-```
-1. git clone    
-4. git status   
-5. git add .    
-6. git commit -m "name"     
-7. git push origin main     
-8. git pull origin main     
-```
+See [CONTRIBUTING.md](CONTRIBUTING.md). This project is licensed under the [MIT License](LICENSE).
 
-## Scenarios
-```
-1) 2 Different Files Changes | -> auto-merge | :q for quiting the warning window
+## Deploy
 
-if 2 or more persons working on the same repo. Person 1 pushed the code, and Person 2 is coding in his folder and wants to push the code, then a 'rejected' warning will be shown:
-
-in this case, Person 2 should pull the code first and then push its own code.
-```
-
-```
-2) Same File Changes | manual-merge:
-
-if 2 or more persons working on a same repo in same file. Auto-Merge failed in this case, so maually accept the changes and after accepting, add, commit and push the code.
-
-```
-## Github Branches:
-
-                      [Main-Branch]
-                            |
-                [Dev-Branch OR Test-Branch]
-                     |                |
-            [Design-Branch]    [Backend-Branch]
-
-```
-git checkout {branch name}
-``` 
-
-## Resources Url:
-* https://www.youtube.com/watch?v=qeXnsqbzBCU&ab_channel=Codanics
+GitHub Actions (`.github/workflows/static.yml`) publishes the static files to GitHub Pages on every push to `main`.
